@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local course inputs
+/utils.py
+/eBook-How-to-Build-a-Career-in-AI.pdf
+/eval_questions.txt
+/generated_questions*.text
+
+# Retrieval indexes and evaluation state
+/sentence_index*/
+/merging_index*/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
